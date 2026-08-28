@@ -18,11 +18,4 @@ relies on commits that have not yet made it to the stable channel.
 ## Example
 
 The example directory contains a "kitchen sink" demo of the widgets contained in
-the package.
-
-![Demo screenshot][]
-
-There's also an interactive demo built for the web available at
-[tvolkert.github.io](https://tvolkert.github.io/#/)
-
-[Demo screenshot]: https://raw.githubusercontent.com/tvolkert/assets/master/chicago/screenshot.png
+the package.<br>Live as a wasm web demo at [zanderso.github.io/chicago](https://zanderso.github.io/chicago/)
