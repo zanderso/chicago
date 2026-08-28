@@ -18,4 +18,4 @@ relies on commits that have not yet made it to the stable channel.
 ## Example
 
 The example directory contains a "kitchen sink" demo of the widgets contained in
-the package. Live as a wasm web demo at [zanderso.github.io/chicago](https://zanderso.github.io/chicago/)
+the package.<br>Live as a wasm web demo at [zanderso.github.io/chicago](https://zanderso.github.io/chicago/)
